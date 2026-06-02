@@ -3,10 +3,7 @@
   "build": {
     "content": [
       {
-        "files": [
-          "**/*.md",
-          "**/*.yml"
-        ],
+        "files": "**/*.{md,yml}",
         "exclude": [
           "_site/**"
         ]
@@ -15,22 +12,22 @@
     "resource": [
       {
         "files": [
-          "docs/includes/**",
-          "docs/media/**"
+          "media/**"
         ]
       }
     ],
     "output": "_site",
     "template": [
       "default",
-      "docs/templates/material"
+      "templates/material"
     ],
     "globalMetadata": {
       "_appName": "Maturity Model for Microsoft 365",
       "_appTitle": "Maturity Model for Microsoft 365",
       "_enableSearch": true,
       "pdf": false,
-      "_appFaviconPath": "docs/media/favicon.ico",
+      "_appFaviconPath": "media/favicon.ico",
+      "_appLogoPath": "media/mm4m365logo-small.svg",
       "_enableNewTab": true
     }
   }
